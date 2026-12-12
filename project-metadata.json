@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-multilingual-ocr",
+  "title": "UnlimitedBD Multilingual OCR",
+  "summary": "Run an explicitly selected local Tesseract OCR engine with bounded language selection and parse its TSV word boxes and confidence values.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Language codes and synthetic TSV fixture; optional trusted image and Tesseract executable.",
+    "outputs": "Recognized word records and coordinates; no automatic translation.",
+    "limitations": "Local Tesseract and selected language data required. No OCR accuracy guarantees, remote uploads or arbitrary CLI flags. Live OCR has not been tested unless a compatible executable is available."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "tesseract",
+    "ocr",
+    "multilingual",
+    "documents",
+    "computer-vision",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Tesseract",
+    "#Ocr",
+    "#Multilingual",
+    "#Documents",
+    "#ComputerVision",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Run an explicitly selected local Tesseract OCR engine with bounded language selection and parse its TSV word boxes and confidence values. Inputs: Language codes and synthetic TSV fixture; optional trusted image and Tesseract executable. Outputs: Recognized word records and coordinates; no automatic translation. Limits: Local Tesseract and selected language data required. No OCR accuracy guarantees, remote uploads or arbitrary CLI flags. Live OCR has not been tested unless a compatible executable is available.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
